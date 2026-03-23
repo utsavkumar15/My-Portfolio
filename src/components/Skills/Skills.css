@@ -1,0 +1,90 @@
+.skills {
+  padding: 60px 10%;
+  background: #000;
+  color: #fff;
+}
+
+/* Title */
+.section-title {
+  font-size: 40px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.section-title .blue {
+  color: #3b82f6;
+}
+
+/* Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.skill-card {
+    /* height: 250px; */
+  background: #0a0a0a;
+  padding: 20px;
+  border: 1px solid #1f2937;
+  transition: 0.3s;
+}
+
+/* Hover */
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: #3b82f6;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.2);
+}
+
+/* Header */
+.skill-header {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.skill-icon {
+  font-size: 28px;
+  color: #3b82f6;
+  min-width: 30px;
+}
+
+/* Text */
+.skill-header h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.skill-desc {
+  font-size: 13px;
+  color: #9ca3af;
+  line-height: 1.4;
+}
+
+/* Footer */
+.skill-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Progress */
+.progress-bar {
+  flex: 1;
+  height: 5px;
+  background: #1f2937;
+}
+
+.progress {
+  height: 100%;
+  background: #3b82f6;
+  transition: width 0.6s ease;
+}
+
+/* Percentage */
+.percentage {
+  font-size: 12px;
+  color: #9ca3af;
+}

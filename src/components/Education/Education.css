@@ -1,0 +1,68 @@
+.education{
+    position:relative;
+}
+
+.timeline{
+
+    position:relative;
+    margin-top:50px;
+    padding-left:40px;
+
+    border-left:2px solid #1e90ff;
+
+}
+
+.timeline-item{
+
+    position:relative;
+    margin-bottom:40px;
+
+}
+
+.timeline-dot{
+
+    position:absolute;
+    left:-10px;
+    top:5px;
+
+    width:16px;
+    height:16px;
+
+    background:#1e90ff;
+
+    border-radius:50%;
+
+}
+
+.timeline-content{
+
+    background:#111;
+    padding:20px;
+    border-radius:8px;
+
+    border:1px solid #222;
+
+    transition:0.3s;
+
+}
+
+.timeline-content:hover{
+
+    border:1px solid #1e90ff;
+
+    transform:translateX(5px);
+
+}
+
+.timeline-content h3{
+    color:#1e90ff;
+    margin-bottom:5px;
+}
+
+.timeline-content h4{
+    margin-bottom:5px;
+}
+
+.timeline-content p{
+    opacity:0.8;
+}
